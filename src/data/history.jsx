@@ -4,11 +4,7 @@ function History() {
   return (
     <div className="font-sans text-gray-800 m-0 p-0 bg-gray-100">
       <header className="relative w-full h-screen overflow-hidden">
-        <img
-          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6pN_OVl13BB1CGR6oxLR3jBDeLx-UM7iHMOb31QFRiQ&s=10"
-          alt="School Desk and Campus"
-          className="w-full h-full object-cover block"
-        />
+
         <div className="absolute inset-0 bg-black/45 flex flex-col justify-center items-center text-center text-white p-5">
           <h1 className="text-5xl md:text-6xl font-bold m-0 tracking-widest uppercase">
             School Desk

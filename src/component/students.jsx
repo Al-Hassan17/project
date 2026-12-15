@@ -10,7 +10,7 @@ const Students = () => {
   
 
       {/* Matched child route renders right here */}
-      <section>
+      <section className="pl-64">
         <Outlet />
       </section>
     </div>
